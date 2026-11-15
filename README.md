@@ -8,6 +8,9 @@
 
 Quiz · Learn · Grow
 
+**Live demo:** https://quizsphere-five.vercel.app
+**API:** https://quizsphere-api-4f1l.onrender.com
+
 </div>
 
 ---
@@ -184,7 +187,6 @@ Open `http://localhost:5173`.
 - Randomized question and option order
 - Dark mode
 - Email verification and password reset
-- Deployment: backend on Render, frontend on Vercel
 
 ## Author
 
